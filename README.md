@@ -59,11 +59,7 @@ pom.xml                      # Dependencies for Aquality + TestNG + Allure
 
 ```json
 {
-  "isRemote": false,
-  "remoteConnectionUrl": "",
-  "browser": "chrome",
-  "timeouts": { "implicit": 0, "explicit": 20, "pageLoad": 60, "script": 30 },
-  "logger": { "level": "info" }
+  //Keep As IT IS
 }
 ````
 
@@ -254,3 +250,4 @@ Happy testing! 🚀
 If you want, I can also generate a **starter checklist** (issues/PR template) to keep teams consistent when adapting this scaffold to new apps.
 ::contentReference[oaicite:0]{index=0}
 ```
+
