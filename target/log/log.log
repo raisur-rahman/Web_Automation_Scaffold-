@@ -1,0 +1,13 @@
+2025-09-30 10:36:24 DEBUG - Got browser profile options from settings file: 
+{disable-popup-blocking=true, profile.default_content_settings.popups=0, download.prompt_for_download=false, intl.accept_languages=en, safebrowsing.enabled=true, download.default_directory=./downloads}
+2025-09-30 10:36:24 DEBUG - Got browser start arguments from settings file: 
+[--disable-search-engine-choice-screen]
+2025-09-30 10:36:24 DEBUG - Got browser logging preferences from settings file: 
+{Performance=All}
+2025-09-30 10:36:28 DEBUG - Set '15' timeout in seconds for loading of pages
+2025-09-30 10:36:28 DEBUG - Set async javascript execution timeout '10' in seconds
+2025-09-30 10:36:28 INFO  - Browser 'CHROME' ready...
+2025-09-30 10:36:28 INFO  - Maximizing browser window
+2025-09-30 10:36:28 INFO  - Navigate to url - 'https://the-internet.herokuapp.com/'
+2025-09-30 10:36:31 INFO  - Waiting for page to load
+2025-09-30 10:36:31 INFO  - Closing browser
